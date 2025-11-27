@@ -4,6 +4,8 @@
   "schemaVersion": 1,
   "id": "fkm",
   "version": "${mod_version}",
+
+  // Replace: Name, Description, Authors; with your info.
   "name": "FabricKotlinMod",
   "description": "Fabric Kotlin Template",
   "authors": ["eikhren"],
@@ -12,7 +14,7 @@
 
   "entrypoints": {
     "main": [
-      "yourmodid.YourMod"
+      "example.FabricKotlinMod"
     ]
   },
 
